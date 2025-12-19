@@ -172,4 +172,4 @@ async def on_ready():
 # --------------------
 # Run Bot (Railway)
 # --------------------
-bot.run(os.getenv("MTQ1MTY3Nzg1NzEyNTM2NzgxOA.G8F4IP.YL_Xm1lRAxJcC0KhM92JxoxTneEmCr5fprj1q8"))
+bot.run(os.getenv("MTQ1MTY3Nzg1NzEyNTM2NzgxOA.Gj01mO.h5mdUzItfhjTj1OTNkBkbS1syQ48xRKFKzGTdE"))
